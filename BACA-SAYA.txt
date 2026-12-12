@@ -1,0 +1,9 @@
+CERDIKITA ABC RACING - deploy ke Netlify
+1. Buka https://app.netlify.com/drop
+2. Seret fail index.html (atau folder ini) ke halaman tersebut.
+3. Netlify beri pautan https.. Buka pada telefon/tablet untuk uji.
+Alternatif: Site > Deploys > drag and drop folder yang mengandungi index.html.
+Tiada backend, API key atau pelayan lain diperlukan.
+
+Ikon: folder icons/ (192, 512, maskable, 1024, apple-touch). Seret SELURUH folder ini ke Netlify
+supaya ikon apabila "Tambah ke Skrin Utama" muncul. index.html sahaja masih berfungsi (ikon kecil sudah tertanam).
